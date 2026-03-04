@@ -1,5 +1,1 @@
 streamlit
-numpy
-pickle
-pandas
-scikit-learn
